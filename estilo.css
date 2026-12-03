@@ -1,0 +1,44 @@
+/* Estilos generales para las listas */
+ul {
+    list-style-type: square;
+    background-color: #f3e5f5;
+    padding: 20px 40px;
+    border-radius: 10px;
+    width: 300px;
+}
+
+/* Estilo de los elementos de la lista */
+ul li {
+    color: #6a1b9a;
+    font-size: 18px;
+    padding: 8px;
+    margin: 5px;
+}
+
+/* Efecto al pasar el cursor */
+ul li:hover {
+    background-color: #e1bee7;
+    border-radius: 5px;
+    color: #4a148c;
+}
+
+/* Estilos para listas ordenadas */
+ol {
+    background-color: #fce4ec;
+    padding: 20px 40px;
+    border-radius: 10px;
+    width: 300px;
+}
+
+ol li {
+    color: #ad1457;
+    font-size: 18px;
+    padding: 8px;
+    margin: 5px;
+}
+
+/* Estilo para el título */
+h2 {
+    color: #7b1fa2;
+    font-family: Arial, sans-serif;
+}
